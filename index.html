@@ -701,15 +701,16 @@
     // 1. FIREBASE INITIALIZATION & STRICT PATH HELPERS
     // =========================================================================
     const appId = typeof __app_id !== 'undefined' ? __app_id : 'roydar-coaching-portal';
-    const firebaseConfig = typeof __firebase_config !== 'undefined'
-      ? JSON.parse(__firebase_config)
-      : {
-          // If hosting standalone on GitHub Pages / Netlify, paste your Firebase config here
-          apiKey: "YOUR_API_KEY",
-          authDomain: "YOUR_PROJECT.firebaseapp.com",
-          projectId: "YOUR_PROJECT_ID"
-        };
-
+    
+const firebaseConfig = {
+  apiKey: "AIzaSyAzgtxRyTleIRrYwUUmRvJWSyZTORpcVo8",
+  authDomain: "roy-dar-mock-test.firebaseapp.com",
+  projectId: "roy-dar-mock-test",
+  storageBucket: "roy-dar-mock-test.firebasestorage.app",
+  messagingSenderId: "13767954215",
+  appId: "1:13767954215:web:29c600ec61baee8fe82302"
+};
+    
     const app = initializeApp(firebaseConfig);
     const auth = getAuth(app);
     const db = getFirestore(app);
